@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklık",
+    "category": "Elektronik",
+    "price": 299.99,
+    "description": "Gürültü engelleyici teknolojiye sahip premium kablosuz kulaklık. 30 saate kadar pil ömrü ve kristal netliğinde ses kalitesi sunar.",
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    "rating": 4.5,
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "name": "Akıllı Saat",
+    "category": "Elektronik",
+    "price": 499.99,
+    "description": "Sağlık takibi, GPS ve 7 gün pil ömrüyle donatılmış akıllı saat. Su geçirmez özelliği ile spor aktivitelerinizde yanınızda.",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+    "rating": 4.7,
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "name": "Spor Ayakkabı",
+    "category": "Giyim",
+    "price": 189.99,
+    "description": "Hafif ve nefes alabilir yapısıyla günlük kullanım ve spor için ideal ayakkabı. Ergonomik taban tasarımı ile maksimum konfor sağlar.",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
+    "rating": 4.3,
+    "stock": 25
+  },
+  {
+    "id": 4,
+    "name": "Laptop Çantası",
+    "category": "Aksesuar",
+    "price": 79.99,
+    "description": "15.6 inç laptopa uygun, su geçirmez ve çizilmez malzemeden üretilmiş profesyonel laptop çantası. USB şarj portu ile konforlu kullanım.",
+    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
+    "rating": 4.2,
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "name": "Mekanik Klavye",
+    "category": "Elektronik",
+    "price": 349.99,
+    "description": "RGB aydınlatmalı, taktil mekanik tuşlara sahip oyuncu klavyesi. N-tuş rollover desteği ve programlanabilir makro tuşlarıyla üstün performans.",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=400&fit=crop",
+    "rating": 4.6,
+    "stock": 12
+  },
+  {
+    "id": 6,
+    "name": "Kahve Makinesi",
+    "category": "Ev & Yaşam",
+    "price": 649.99,
+    "description": "Tam otomatik espresso makinesi. 19 bar basınç, entegre süt köpürtücü ve programlanabilir içecek seçenekleriyle ev konforunuzu artırır.",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=400&fit=crop",
+    "rating": 4.8,
+    "stock": 5
+  },
+  {
+    "id": 7,
+    "name": "Güneş Gözlüğü",
+    "category": "Aksesuar",
+    "price": 129.99,
+    "description": "UV400 korumalı polarize camlara sahip premium güneş gözlüğü. Hafif titanyum çerçeve ve yüksek kontrast lens teknolojisi.",
+    "imageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop",
+    "rating": 4.4,
+    "stock": 20
+  },
+  {
+    "id": 8,
+    "name": "Sırt Çantası",
+    "category": "Aksesuar",
+    "price": 159.99,
+    "description": "30 litre kapasiteli, ergonomik tasarımlı outdoor sırt çantası. Yağmur kılıfı dahil, laptop bölmeli ve çok sayıda cepli.",
+    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a45?w=400&h=400&fit=crop",
+    "rating": 4.1,
+    "stock": 18
+  }
+]
